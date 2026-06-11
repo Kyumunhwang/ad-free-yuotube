@@ -1,0 +1,14 @@
+# Ignore local portable python environment
+python_embed/
+python-embed.zip
+get-pip.py
+
+# Ignore local storage database containing watch history and user playlists
+storage.json
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore Streamlit local system config (if desired)
+.streamlit/
